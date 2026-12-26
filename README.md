@@ -57,7 +57,7 @@ python3 scripts/siyuan.py list_notebooks
 python3 scripts/siyuan.py search_docs "经验"
 
 # 全文检索正文关键词
-python3 scripts/siyuan.py search_fulltext "监管处罚" 20
+python3 scripts/siyuan.py search_fulltext "最新公告" 20
 
 # 导出整篇文档为 Markdown
 python3 scripts/siyuan.py get_doc_markdown <doc_id>
