@@ -1,4 +1,4 @@
-# siyuan-note —— 思源笔记检索与读写技能
+# 思源笔记 For Octop —— 思源笔记检索与读写技能
 
 这是一个面向 AI Agent / 命令行使用的**思源笔记（SiYuan）操作技能**。通过思源内核的 HTTP API，可以列出笔记本、按标题或全文搜索文档、导出 Markdown、读取块、查询数据库，以及从 Markdown 新建文档。
 
